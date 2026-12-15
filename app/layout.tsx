@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "QuickShare — text & files between your devices",
+  title: "DM-SHARE — text & files between your devices",
   description: "Share text and files directly between browsers. No account, database, or cloud file storage.",
-  applicationName: "QuickShare",
+  applicationName: "DM-SHARE",
 };
 
 export const viewport: Viewport = {
